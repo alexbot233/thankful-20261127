@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+makefun-keypair.json
